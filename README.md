@@ -15,7 +15,7 @@ Du kommer steg för steg lära dig att sätta upp projektet, skriva funktioner m
 
 ---
 
-## Steg 1 – Skapa package.json
+## 1. Skapa package.json
 
 ```bash
 npm init -y
@@ -25,7 +25,7 @@ Detta skapar en `package.json` som håller koll på ditt projekt.
 
 ---
 
-## Steg 2 – Installera TypeScript och Node-typer
+## 2. Installera TypeScript och Node-typer
 
 Installera TypeScript och typdefinitioner för Node:
 
@@ -35,7 +35,7 @@ npm i -D typescript @types/node
 
 ---
 
-## Steg 3 – Skapa `tsconfig.json`
+## 3. Skapa `tsconfig.json`
 
 Generera en `tsconfig.json`:
 
@@ -60,7 +60,7 @@ En `tsconfig.json` styr hur TypeScript kompilerar din kod.
 
 ---
 
-## Steg 4 – Första programmet
+## 4. Första programmet
 
 1. Skapa mappen `src/` och filen `index.ts`.
 2. Skriv en rad kod:
@@ -87,7 +87,7 @@ npm start
 
 ---
 
-## Steg 5 – Läsa input från terminalen
+## 5. Läsa input från terminalen
 
 Nu vill vi prata med användaren. Vi använder `readline` some är en del av node:
 
@@ -108,7 +108,7 @@ rl.question("Vad heter du? ", (answer) => {
 
 ---
 
-## Steg 6 – Gör det med async/await
+## 6. Gör det med async/await
 
 Callback-kod blir snabbt rörig. Skapa därför denna hjälpfunktion:
 
@@ -128,7 +128,7 @@ Eftersom `await` måste köras inne i en funktion så skapa functionen `main`
 
 ---
 
-## Steg 7 – Ställ en fråga till användaren
+## 7. Ställ en fråga till användaren
 
 En quizfråga behöver:
 
@@ -142,7 +142,7 @@ Definiera denna typ `Question` i TypeScript. Därefter:
 
 ---
 
-## Steg 8 – Funktion för att kolla svar
+## 8. Funktion för att kolla svar
 
 Skriv en funktion som:
 
@@ -153,7 +153,7 @@ Skriv en funktion som:
 
 ---
 
-## Steg 9 – Flera frågor
+## 9. Flera frågor
 
 - Skapa en array med flera frågor
 - Loopa igenom frågorna och ställ dem en efter en
@@ -161,7 +161,7 @@ Skriv en funktion som:
 
 ---
 
-## Steg 10 – Extra-utmaningar
+## 10. Extra-utmaningar
 
 - Låt vissa frågor ha olika typer på svaret (`string | number | boolean`)
 - Lägg till ett fält `help?: string` som ger en ledtråd
@@ -169,9 +169,9 @@ Skriv en funktion som:
 
 ---
 
-## Steg 11 – Success ✅
+## :boom: Success!
 
-När du är klar kan du:
+När du har gjort dessa uppgifter kommer du att kunna:
 
 - Sätta upp ett TypeScript-projekt från grunden
 - Använda `tsc` för att kompilera och `node` för att köra
@@ -181,7 +181,7 @@ När du är klar kan du:
 
 ---
 
-## Vidare läsning
+## Läs mer
 
 - [Basic Types](https://www.typescriptlang.org/docs/handbook/2/basic-types.html)
 - [Everyday Types](https://www.typescriptlang.org/docs/handbook/2/everyday-types.html)
