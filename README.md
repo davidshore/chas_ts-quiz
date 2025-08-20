@@ -89,7 +89,7 @@ npm start
 
 ## 5. Läsa input från terminalen
 
-Nu vill vi prata med användaren. Vi använder `readline` some är en del av node:
+Nu vill vi prata med användaren. Vi använder `readline` som är en del av node:
 
 ```ts
 import readline from "node:readline";
